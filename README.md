@@ -20,11 +20,11 @@ used in the case-studies of the e-book (Biometry:The 5Rs).
 The link to the e-book is
 <http://mario24freo.github.io/Biometry_The_5Rs> which is in a
 draft/development phase and version 1 is planned to be released on
-December 7, 2026.
+December 25, 2026.
 
 Also, under construction is the other e-book :
 <http://mario24freo.github.io/PizzaRioZ> and version 1 is also planned
-to be released on December 7, 2026.
+to be released soon!
 
 Please note, that since the arrival of AI agents such as “Claudio”
 (claude-ai pro), it is sometimes more efficient to ask Claudio to
