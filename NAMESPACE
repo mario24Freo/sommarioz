@@ -3,6 +3,7 @@
 export(gt.2waytable.soz)
 export(gt.add.lines.2waytable.soz)
 export(sommarioz)
+export(spaghetti.lines.p.rep.design.soz)
 importFrom(Rdpack,reprompt)
 importFrom(gt,
   cell_borders,
