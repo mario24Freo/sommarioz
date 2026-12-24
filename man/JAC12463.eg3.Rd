@@ -35,22 +35,7 @@ str(JAC12463.eg3)
 unit.trt.canon <- dae::designAnatomy(formulae =
   list(unit=~ Row+Column+Row:Column, trt=~ Entry),
   data = JAC12463.eg3)
-summ1<- summary(unit.trt.canon, which.criteria = c("aeff","eeff","order"))
-summ2 <- summary(unit.trt.canon, which.criteria = c("aeff","eeff","order"), labels.swap = TRUE)
-print(summ1)
-print(summ2)
-
-#graph duplicates only with a spaghetti plot
-#notice 2x2 groupings of the blue-lines and the forest-green lines
-source(system.file("scripts", "JAC12463.spaghetti.graph.dups.R", package = "sommarioz"))
-\dontrun{print(fig1)
-## Vector SVG, for HTML books
-svglite::svglite("fig1.svg", width = 6, height = 6)
-print(fig1); dev.off()
-## for PDF books
-cairo_pdf("fig1.pdf", width = 6, height = 6)
-print(fig1)
-dev.off()
-}
+sum.JAC12463.eg3<- summary(unit.trt.canon, which.criteria = c("all"))
+print(sum.JAC12463.eg3)
 }
 \keyword{datasets}
