@@ -53,7 +53,11 @@ spaghetti.lines.p.rep.design.soz<-
   maxrowplus <- maxrow+0.5
   maxcolumnplus <- maxcolumn+0.5
   if(!is.null(topLHcorner)){topRows<- topLHcorner[1]
-  topColumns <- topLHcorner[2]}
+  topColumns <- topLHcorner[2]
+  topRowsplus <- topRows+0.5
+  topColumnsplus <- topColumns+0.5
+
+  }
   #assuming entries in topLH corner eg 10x6 to be blue
   blue.entries <- unique(
    as.character( dat$Entry)[dat$row <= topRows &
@@ -76,7 +80,7 @@ spaghetti.lines.p.rep.design.soz<-
                panel = function(x, y, ...) {
                  lattice::panel.abline(h = 1:25, v = 1:12, col = "grey92")   # cell grid
                  if(!is.null(topLHcorner)){
-                   lattice::panel.rect(0.5, maxrowplus, maxcolumnplus,
+                   lattice::panel.rect(0.5, topRowsplus, topColumnsplus,
                               0.5, border = border.colour, lty = 2)}  # top-left corner block
                  lattice::panel.superpose(x, y, ...)
                  ## label BOTH ends of every line with its Entry, in the line's colour
@@ -86,5 +90,4 @@ spaghetti.lines.p.rep.design.soz<-
                             col = dat$colour.entry)
                })
 }#end of function
-
 
